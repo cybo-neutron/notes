@@ -1,0 +1,8 @@
+- Abstract Data Type 
+- Go doesn't have class
+- Field names in Go must be unique
+- The fields can be of any type even
+	- structs
+	- functions
+	- interfaces
+- 
